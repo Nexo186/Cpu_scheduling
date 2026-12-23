@@ -22,4 +22,3 @@ Priority column and Quantum box appear as needed.
 ```bash
 python scheduler.py
 ```
-"""
