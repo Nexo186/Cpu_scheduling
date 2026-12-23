@@ -1,5 +1,5 @@
 """
-CPU Scheduling Simulator (Operating Systems project)
+CPU Scheduling Simulator
 
 Supports:
   1. FCFS  - First Come First Serve

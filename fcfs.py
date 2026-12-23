@@ -1,7 +1,5 @@
 """
 FCFS CPU Scheduling Simulator
-Student: Muhammad Nader Elkasas   ID: 2520837
-Operating Systems - Assignment 3
 """
 
 import sys
