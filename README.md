@@ -1,6 +1,6 @@
 # CPU Scheduling Simulator
 
-Operating Systems college project. Computes **Start Time (ST)**, **Completion Time (CT)**,
+Computes **Start Time (ST)**, **Completion Time (CT)**,
 **Turnaround Time (TAT)** and **Waiting Time (WT)** for processes.
 
 ## Algorithms
