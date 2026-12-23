@@ -1,12 +1,11 @@
 """
 Non-preemptive SJF CPU Scheduling Simulator (Tkinter GUI + console mode)
-Student: Muhammad Nader Elkasas   ID: 2520837
 Operating Systems - Assignment 2
 
 Run:
-    py 2520837_Muhammad_Nader_Elkasas_SJF.py            -> opens the GUI window
-    py 2520837_Muhammad_Nader_Elkasas_SJF.py --tests    -> runs the 4 test cases in the console
-    py 2520837_Muhammad_Nader_Elkasas_SJF.py --interactive -> enter processes in the console
+    py 2520837_SJF.py            -> opens the GUI window
+    py 2520837_SJF.py --tests    -> runs the 4 test cases in the console
+    py 2520837_SJF.py --interactive -> enter processes in the console
 
 SJF rule (non-preemptive): when the CPU is free, choose the arrived process
 with the smallest burst time; ties go to the earlier arrival. If nothing has
